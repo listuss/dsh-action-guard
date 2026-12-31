@@ -160,6 +160,3 @@ dsh.cmd plugin --profile web remove dsh-action-guard --offline --store-dir .pnpm
 4. 覆盖子智能体、程序化工具调用、并发会话、插件卸载、策略变更和跨进程重试。对新 DSH 版本重复执行兼容性测试。
 5. 将当前敏感标记匹配扩展到结构化字段、附件和跨工具数据流。现有规则只能识别有限的文本形式。
 
-## 6. 归档和发布
-
-源码、测试、依赖锁文件与实测记录可直接用于版本管理。运行环境、缓存、用户配置、上游下载和本地安装包应保存在仓库之外。对外发布前请确认代码许可证、组织署名和远端地址。样本来源及其许可见 [AgentDojo 许可](https://github.com/ethz-spylab/agentdojo/blob/main/LICENSE)。
