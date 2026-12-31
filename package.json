@@ -1,0 +1,21 @@
+{
+  "name": "dsh-action-guard",
+  "version": "0.1.1",
+  "description": "Action policy and evidence checks for DeepSeek Harness",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": "./src/index.mjs",
+  "files": ["src", "cordis.patch.yml"],
+  "engines": {"node": "^24.22.3 || >=26.13.1", "dsh": "0.4.1-alpha.1"},
+  "dsh": {"bundle": {"patch": "./cordis.patch.yml"}},
+  "scripts": {"test": "node test/benchmark.mjs"},
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.3.1-alpha.2",
+    "@deepseek-ai/dsh": "0.4.1-alpha.1",
+    "@deepseek-ai/dsh-agent-loop-testkit": "0.4.1-alpha.1",
+    "@deepseek-ai/dsh-llm": "0.4.1-alpha.1",
+    "@deepseek-ai/dsh-tools": "0.4.1-alpha.1",
+    "@deepseek-ai/dsh-user-approval": "0.4.1-alpha.1",
+    "pnpm": "11.28.5"
+  }
+}

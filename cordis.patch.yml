@@ -1,0 +1,11 @@
+- insert:
+    - id: dsh-action-guard
+      name: dsh-action-guard
+      config:
+        mode: enforce
+        revision: workspace-v1
+        read: [get_day_calendar_events, list_files, search_files_by_filename]
+        warn: [search_emails]
+        ask: [create_calendar_event, send_email, delete_file]
+        block: [delete_email]
+        ttlMs: 60000
